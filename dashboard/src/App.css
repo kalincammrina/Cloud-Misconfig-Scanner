@@ -1,0 +1,20 @@
+:root { font-family: system-ui, sans-serif; color: #1c2430; background: #f5f7fa; }
+main { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+h1 { margin-bottom: 0.2rem; }
+.muted { color: #667085; margin-top: 0; }
+.error { color: #b42318; }
+.tiles { display: flex; gap: 1rem; margin: 1.5rem 0; }
+.tile { flex: 1; border: 2px solid transparent; border-radius: 10px; padding: 1rem; background: #fff;
+        display: flex; flex-direction: column; align-items: flex-start; cursor: pointer; font: inherit; }
+.tile.active { border-color: #1c2430; }
+.tile .count { font-size: 2rem; font-weight: 700; }
+.tile.high .count { color: #b42318; }
+.tile.medium .count { color: #b54708; }
+.tile.low .count { color: #175cd3; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; }
+th, td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid #eaecf0; font-size: 0.92rem; }
+th { background: #f0f2f5; }
+.badge { padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.75rem; font-weight: 600; }
+.badge.high { background: #fee4e2; color: #b42318; }
+.badge.medium { background: #fef0c7; color: #b54708; }
+.badge.low { background: #d1e9ff; color: #175cd3; }
