@@ -1,5 +1,7 @@
 # Cloud Misconfiguration Scanner
 
+Website (live): https://kalincammrina.github.io/Cloud-Misconfig-Scanner/
+
 Scans an AWS account for three of the most common cloud security mistakes, on a schedule, and shows the results on a React dashboard.
 
 | Check | What it looks for | Why it matters |
